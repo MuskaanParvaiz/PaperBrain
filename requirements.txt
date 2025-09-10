@@ -1,0 +1,10 @@
+streamlit
+langchain>=0.2
+langchain-community>=0.2
+langchain-core>=0.2
+langchain-text-splitters>=0.2
+langchain-groq>=0.1
+chromadb>=0.5
+pypdf>=4
+sentence-transformers>=3.0
+python-dotenv>=1.0
